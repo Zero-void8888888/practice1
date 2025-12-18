@@ -1,0 +1,92 @@
+/* General setup */
+
+
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('fonts/FiraSans-Regular.woff2') format('woff2'),
+      url('fonts/FiraSans-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  src: url('fonts/Quicksand-Regular.woff2') format('woff2'),
+      url('fonts/Quicksand-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.bbh-bogle-regular {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+html {
+    font-size: 10px;
+    margin: 0;
+    font-family: sans-serif;
+  }
+  
+  body {
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  /* Typography */
+  
+  h1 {
+    font-size: 3.2rem;
+  }
+  
+  h2 {
+    font-size: 2.4rem;
+  }
+  
+  p {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    word-spacing: 0.6rem;
+  }
+/*  media quries used to shrink the text size based on the screen size*/
+  @media (min-width: 30em) {
+    html {
+      font-size: 125%;
+    }
+  }
+  
+  @media (min-width: 40em) {
+    html {
+      font-size: 150%;
+    }
+  }
+  
+  @media (min-width: 50em) {
+    html {
+      font-size: 175%;
+    }
+  }
+  
+  @media (min-width: 60em) {
+    html {
+      font-size: 200%;
+    }
+  }
+ 
+  /* The font-size is proportionate to the screen size  using calc function because
+  the browser does it for you*/
+
+
+  /* The font-size is proprotinate to the screen size using the clamp function :
+  the first value is the minimum, the middle value is like calc , and the upper one
+  is the max*/
+
+  html {
+    font-size: clamp(1rem, 0.75rem + 1.5vw, 2rem);
+  }
